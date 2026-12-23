@@ -32,6 +32,30 @@ Structure is information. Structural devices, numbering, eyebrows, dividers, lab
 
 Do not add eyebrows by default. An eyebrow — the small uppercase kicker label sitting above a section heading (e.g. "01 · THE PROBLEM", "HOW IT WORKS") — is one of the strongest tells of templated, AI-generated design. It almost always restates the heading it sits on and adds a decorative row without adding information. Omit it. Let the heading itself carry the section. Only use an eyebrow when it conveys something the heading genuinely cannot and the reader needs — a true category/kicker, a step index in a real sequence, a status — and never merely to label or restate. When in doubt, leave it out.
 
+**Show the data, hide the explanation.** This is a hard rule, not a style note. The user has
+flagged this as a recurring problem: screens cluttered with sentences that explain the screen ("The bar's right
+edge is the 1% cap", "Dot is what happened. Line is what the model assumed", wordy captions under
+the headline numbers). The surface carries what the person came to read: the numbers, states and
+names, each with the shortest label that identifies it. Explanation, definitions, legends,
+caveats and "how to read this" text live one interaction away: a hover/focus tooltip, a small
+(i) or (?) button that opens a popover or modal, or a help drawer. Default to hidden.
+- **Headline numbers:** value, unit and a 1-3 word label. No sentence under it. A delta or
+  status chip may sit beside it; a caption may not.
+- **Charts and plots:** a legend is a few swatches with one-word names, and direct labels beat
+  legends. A reference line gets a short tag ("model 5 bps"), never a sentence. How it is
+  computed goes behind (i).
+- **Section headings:** a noun phrase ("Slippage"), not a description of what the section shows.
+  No subtitle row under it.
+- **Allowed on the surface:** things that change what the person does next (an error, a halt,
+  stale data, an empty state with its action). Everything else is hover or (i) material.
+- **Test:** for every sentence on the surface ask "would a returning user who knows this screen
+  still read this every visit?" If no, move it behind an (i). If a label can be replaced by its
+  number alone, drop the label's sentence.
+- Make the (i) accessible: a real button with an aria-label, reachable by keyboard, content in
+  a tooltip or dialog that opens on focus/click as well as hover (hover alone fails touch).
+- In a mock or canvas design, still draw the (i) marks and show one popover open, so the
+  explanation is designed, not just removed.
+
 Leverage motion deliberately. Think about where and if animation can serve the subject: a page-load sequence, a scroll-triggered reveal, hover micro-interactions, ambient atmosphere. An orchestrated moment usually lands harder than scattered effects; choose what the direction calls for. However, sometimes less is more, and extra animation contributes to the feeling that the design is AI-generated.
 
 Match complexity to the vision. Maximalist directions need elaborate execution; minimal directions need precision in spacing, type, and detail. Elegance is executing the chosen vision well.
@@ -66,4 +90,4 @@ Use active voice as default. A control should say exactly what happens when it's
 
 Treat failure and emptiness as moments for direction, not mood. Explain what went wrong and how to fix it, in the interface's voice rather than a person's. Errors don't apologize, and they are never vague about what happened. An empty screen is an invitation to act.
 
-Keep the register conversational and tuned: plain verbs, sentence case, no filler, with tone matched to the brand and the audience. Let each element do exactly one job. A label labels, an example demonstrates, and nothing quietly does double duty.
+Keep the register conversational and tuned: plain verbs, sentence case, no filler, with tone matched to the brand and the audience. Let each element do exactly one job. A label labels, an example demonstrates, and nothing quietly does double duty. A label is not a place to explain: if you are writing a clause after the noun, it belongs behind an (i). Fewer words almost always wins; reread finished copy once and cut every sentence the numbers already say.
