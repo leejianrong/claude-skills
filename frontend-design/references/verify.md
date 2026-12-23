@@ -32,6 +32,9 @@ output and the accessibility tree show what is actually wrong.
   stops.
 - **Fonts:** every declared face actually loads. A face named in CSS but never loaded falls
   back silently.
+- **Copy density:** read every visible string on the surface. Any full sentence that explains
+  the UI (what a bar, line, dot or number means, how it is computed, what the cap is) moves
+  behind an (i) or tooltip. Headline numbers have no caption sentence. Fix before reporting.
 - **Accessibility tree:** use the snapshot, not a screenshot, to find unlabeled controls and
   heading-order problems.
 
@@ -39,7 +42,8 @@ output and the accessibility tree show what is actually wrong.
 
 After the build works, one pass each, in this order, so later passes do not undo earlier ones:
 
-1. Baseline: spacing, alignment, overflow, specificity clashes.
+1. Baseline: spacing, alignment, overflow, specificity clashes, and cut the explanatory copy
+   (see Copy density).
 2. Accessibility: the keyboard, contrast and label checks above.
 3. Motion and performance: remove motion that serves nothing, check images and fonts.
 4. Last look: remove one thing. Then compare against the plan; if the page now reads like a
