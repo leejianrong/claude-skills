@@ -1,5 +1,16 @@
 # Browser Session Management
 
+## Contents
+- Named Browser Sessions
+- Browser Session Isolation Properties
+- Browser Session Commands
+- Environment Variable
+- Common Patterns
+- Attaching to a Running Browser
+- Default Browser Session
+- Browser Session Configuration
+- Best Practices
+
 Run multiple isolated browser sessions concurrently with state persistence.
 
 ## Named Browser Sessions

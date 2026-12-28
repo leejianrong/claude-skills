@@ -120,6 +120,9 @@ its licence before reusing.
 | `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `skills/find-skills/` |
 | `playwright-cli` | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) (Apache-2.0, `LICENSE.txt` included; from `@playwright/cli` 0.1.24) | `skills/playwright-cli/` |
 
+The longer `playwright-cli` reference files carry a `Contents` list added here to satisfy this
+repo's validator.
+
 To pull an upstream fix, copy the updated directory in and open a PR — there is
 no lock file or updater in play anymore.
 
