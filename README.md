@@ -118,6 +118,7 @@ its licence before reusing.
 | Skill | Source | Path upstream |
 | --- | --- | --- |
 | `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `skills/find-skills/` |
+| `playwright-cli` | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) (Apache-2.0, `LICENSE.txt` included; from `@playwright/cli` 0.1.24) | `skills/playwright-cli/` |
 
 To pull an upstream fix, copy the updated directory in and open a PR — there is
 no lock file or updater in play anymore.
