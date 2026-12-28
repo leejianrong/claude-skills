@@ -52,6 +52,9 @@ project harder than ten badges.
   the README needs the two things people actually do first.
 - **Marketing language without proof.** "Blazing fast" means nothing without a number, a
   benchmark, or something the reader can see for themselves.
+- **AI-attribution boilerplate.** No "Generated with Claude Code" or "Co-Authored-By: Claude"
+  line in a README, a PR description or a commit message you write for this owner. Never add
+  one, and remove any you find while auditing.
 - **Staleness.** An inaccurate README is worse than a sparse one — it actively costs the
   reader time and erodes trust in everything else the project says. This is the failure mode
   that undoes every other practice on this list, because a reader can't tell which parts
