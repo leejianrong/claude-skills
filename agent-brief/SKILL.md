@@ -32,6 +32,11 @@ Before adding anything, ask whether an agent reading the repo would already know
   `runAsUser` in the Go service — they drift silently otherwise")
 - Files that must never be committed, beyond what `.gitignore` already blocks
 - Review/merge standards (CODEOWNERS approval required, DCO sign-off, squash-only)
+- Authorship hygiene, when the owner has a rule: **no `Co-Authored-By: Claude …` trailer in
+  commit messages and no "Generated with Claude Code" line in PR bodies — ever.** State it as
+  a plain prohibition; an agent's harness otherwise adds these by default, so this is
+  genuinely unrecoverable from the repo. Never write an attribution template into a brief,
+  and when auditing an existing brief, delete any that is there.
 - Where the deep docs live, so the agent can go find them
 
 A file that only ever holds this second category stays short by construction — the filter
