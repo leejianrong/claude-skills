@@ -132,9 +132,10 @@ Each principle names the practice and the smell that means it's missing. Depth l
     can't see it running: a health endpoint, structured logs, and minimal metrics or error
     tracking. And a single command (a `Makefile`/`Taskfile` target) that brings the whole
     stack up locally. Bare `make` should list targets, not run one, and the command should
-    pick a free port itself instead of hardcoding one. See
+    pick a free port itself instead of hardcoding one. Ctrl+C should stop it
+    quietly: no traceback, no make error, nothing left running. See
     `references/local-dev-ergonomics.md`. *Smell: bare `make` launches a server, or the
-    one-command entry point fails because its port is taken.*
+    one-command entry point fails because its port is taken, or Ctrl+C ends in a traceback.*
 
 18. **Prove a claim against the real artifact before reporting it.** Check the running
     thing, not a proxy like "it compiled" or the agent's own summary. A performance number
@@ -157,14 +158,16 @@ Copy in roughly this order; each step is independently useful.
 9. **Branch-per-slice + PR-only**, protected `main`, worktrees for parallel work.
 10. **Secrets ignored + scanned**; **lockfiles committed + vuln-scanned**; an update cadence.
 11. **Docs-as-code** published on merge with a PR build-check; **ADRs** for decisions.
-12. **Health check + structured logs**, and a **one-command** dev/demo loop.
+12. **Health check + structured logs**, and a **one-command** dev/demo loop that picks a free
+    port and stops quietly on Ctrl+C.
 
 ## Checklist B — audit an existing repo
 
 Ask each question. Every "no" is a high-value next add, roughly in priority order.
 
 - Can a newcomer bring the whole stack up with **one command**, and does a bare
-  **`make`** (no target) show help rather than run the first target?
+  **`make`** (no target) show help rather than run the first target? Does it still start when
+  the default port is taken, and does **Ctrl+C** stop it without a traceback?
 - Do the **fast tests run with no infra**, and are the slow ones separated?
 - Is there a **pre-push gate** that mirrors the cheap CI jobs?
 - Does **CI** use **frozen installs + caching + parallel jobs**?
